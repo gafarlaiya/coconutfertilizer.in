@@ -1,6 +1,6 @@
 from article import table, callout, steps, checks, cards
 
-PATH = "/button-shedding/"
+PATH = "/fruit-setting/"
 KICKER = "Problem guide"
 H1 = "Coconut Fruit Setting Problems: Button Shedding, Flowers Falling and Nut Drop"
 TITLE = "Coconut Fruit Setting Problem: Flowers and Nuts Falling | CoconutFertilizer.in"

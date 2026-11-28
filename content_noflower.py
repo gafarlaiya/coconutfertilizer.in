@@ -71,7 +71,7 @@ FAQ = [
 PAS = ["coconut tree not flowering reason", "coconut tree not giving fruit", "coconut tree flowering age", "dwarf coconut flowering time", "coconut tree only leaves no nuts", "how to make coconut tree flower",
        "coconut palm not bearing after 8 years", "shade coconut yield", "coconut tree phosphorus", "coconut white grub"]
 RELATED = [("/slow-growth/", "Slow growth and stunted palms", "Why a palm grows slowly and what helps."),
-           ("/button-shedding/", "Button shedding and nut fall", "When flowers form but nuts drop."),
+           ("/fruit-setting/", "Button shedding and nut fall", "When flowers form but nuts drop."),
            ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses by palm age.")]
 SOURCES = ["Niral, V., Rajesh, M. K. and Parthasarathy, V. A. Coconut (flowering ages of dwarfs, talls and hybrids). ICAR-CPCRI.",
            "Review of coconut flowering and pollination biology (core.ac.uk/download/236019909).",
