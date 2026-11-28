@@ -28,8 +28,11 @@ ICON = {
 
 from pages import PAGES, HOME_PROBLEMS, HOME_TOOLS, JOURNEY, BENTO, NAV, BOTTOM
 import page_calc
+import article
+import content_whitefly
+ARTICLES = [content_whitefly]
 
-BUILT_PAGES = {page_calc.PATH}   # paths with a real content builder; everything else in PAGES is a draft placeholder
+BUILT_PAGES = {page_calc.PATH} | {a.PATH for a in ARTICLES}   # paths with a real content builder; everything else in PAGES is a draft placeholder
 
 
 def wa(text):
@@ -153,6 +156,10 @@ if __name__ == "__main__":
     write(page_calc.PATH, shell(page_calc.PATH, page_calc.TITLE, page_calc.DESC, page_calc.body(), [("/", "Home"), (cp["parent"], PAGES[cp["parent"]]["nav"])],
                                 live=False, schemas=page_calc.schemas(SITE),
                                 scripts='<script src="/calc.js"></script><script src="/calc-ui.js"></script>\n'))
+    for a in ARTICLES:
+        ap = PAGES[a.PATH]
+        write(a.PATH, shell(a.PATH, a.TITLE, a.DESC, article.render(vars(a), media), [("/", "Home"), (ap["parent"], PAGES[ap["parent"]]["nav"])],
+                            live=False, schemas=article.schemas(SITE, vars(a))))
     for f in ("calc.js", "calc-ui.js"):
         shutil.copy(os.path.join(ROOT, "src", f), DIST)
     write("/404.html", shell("/404.html", "Page not found | CoconutFertilizer.in", "This page does not exist.",

@@ -89,6 +89,8 @@ _L = [
     P("/pests-and-diseases/red-palm-weevil/", "Red palm weevil", "Red Palm Weevil in Coconut", "Early detection, monitoring and official management of red palm weevil.",
       ["What are the early signs on the palm?", "How does it spread?", "What monitoring and prevention do official sources recommend?", "When must I call an expert?"],
       parent="/pests-and-diseases/", keywords=["red palm weevil"]),
+    P("/pests-and-diseases/rugose-spiralling-whitefly/", "Whitefly", "Whitefly on Coconut", "Identify rugose spiralling whitefly and sooty mould, and manage them.", [], parent="/pests-and-diseases/", keywords=["rugose spiralling whitefly"]),
+    P("/coconut-button-shedding-and-nut-fall/", "Button shedding", "Coconut Button Shedding and Nut Fall", "Why young nuts drop and how to tell the causes apart.", ["Why do buttons fall?"], parent="/nutrition-and-fertilizer/", keywords=["coconut button shedding"]),
     P("/pests-and-diseases/coconut-eriophyid-mite/", "Eriophyid mite", "Coconut Eriophyid Mite", "Symptoms on nuts, spread and official management of the coconut eriophyid mite.",
       ["How do I recognise mite damage on nuts?", "How does it spread?", "What do official sources recommend?", "How do I avoid confusing it with nutrient problems?"],
       parent="/pests-and-diseases/", keywords=["coconut eriophyid mite"]),

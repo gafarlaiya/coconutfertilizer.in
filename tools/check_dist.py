@@ -71,7 +71,7 @@ for f, p in parsed.items():
         if href.startswith(SITE): u = urlsplit(href[len(SITE):] or "/")
         n_links += 1
         path = u.path or "/"
-        if not path.startswith("/") and not u.path:   # same-page anchor
+        if not u.path:   # same-page anchor
             tf = f
         else:
             tf = target(unquote(path))
