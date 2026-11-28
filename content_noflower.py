@@ -63,15 +63,15 @@ FAQ = [
     ("Why is my coconut tree not giving flowers?", "Common reasons are age or variety, shade, underplanting, severe potassium, boron or nitrogen shortage, drought, root disease and white grubs."),
     ("Can fertilizer make a coconut tree flower?", "Balanced nutrition helps if a shortage is the cause. A Sri Lankan study linked low phosphorus and magnesium with non-bearing palms. Test first."),
     ("Does shade stop coconut from flowering?", "Heavy shade, crowding and underplanting can delay flowering for years."),
-    ("Why does my coconut tree only have male flowers?", "A spike carries many male flowers and relatively few female ones, and male flowers open first. A palm shedding all its female flowers is a different issue; see button shedding."),
+    ("Why does my coconut tree only have male flowers?", "A spike carries many male flowers and relatively few female ones, and male flowers open first. A palm shedding all its female flowers is a different issue; see <a href=\"/fruit-dropping/\">fruit dropping</a>; if flowers open but few nuts form, see <a href=\"/fruit-setting/\">fruit setting</a>."),
     ("My coconut palm is 8 years old and has not flowered. What should I do?", "Check the variety, light, roots and nutrition in that order, and test the soil and leaf. Palms beyond the usual range often have a clear cause."),
     ("Is white grub a reason for non-flowering coconut?", "TNAU lists delayed flowering with yellow leaves and premature nut shedding among white grub symptoms; digging at the base exposes them."),
     ("When should I replace a non-bearing palm?", "If it yields very little year after year despite correct care, or is diseased, replace it with a recommended variety."),
 ]
 PAS = ["coconut tree not flowering reason", "coconut tree not giving fruit", "coconut tree flowering age", "dwarf coconut flowering time", "coconut tree only leaves no nuts", "how to make coconut tree flower",
        "coconut palm not bearing after 8 years", "shade coconut yield", "coconut tree phosphorus", "coconut white grub"]
-RELATED = [("/slow-growth/", "Slow growth and stunted palms", "Why a palm grows slowly and what helps."),
-           ("/fruit-setting/", "Button shedding and nut fall", "When flowers form but nuts drop."),
+RELATED = [("/fruit-setting/", "Fruit setting problems", "Flowers open but few nuts form."), ("/slow-growth/", "Slow growth and stunted palms", "Why a palm grows slowly and what helps."),
+           ("/fruit-dropping/", "Button shedding and nut fall", "When flowers form but nuts drop."),
            ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses by palm age.")]
 SOURCES = ["Niral, V., Rajesh, M. K. and Parthasarathy, V. A. Coconut (flowering ages of dwarfs, talls and hybrids). ICAR-CPCRI.",
            "Review of coconut flowering and pollination biology (core.ac.uk/download/236019909).",

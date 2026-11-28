@@ -35,7 +35,7 @@ SECTIONS = [
 ("manage", "Step-by-step management that works with nature", "" ) ,
 ("nutrition", "Keep the palm strong: nutrition and water", """
 <p>A well-fed palm tolerates a bad pest year better. For fertilizer doses by palm age and soil, use our <a href="/coconut-fertilizer/">coconut fertilizer schedule and calculator</a>. The sources we cite give an adult tall palm about 500 g nitrogen, 320 g P<sub>2</sub>O<sub>5</sub> and 1,200 g K<sub>2</sub>O per year in splits (ICAR-CPCRI and CDB, 2020). Potash matters most, because it keeps leaves working and helps the palm hold on to nuts.</p>
-<p>Irrigation is the other pillar. Summer water stress weakens a palm and increases button fall, which is a separate problem covered in <a href="/fruit-setting/">button shedding and nut fall</a>. Do not over-fertilize with nitrogen during a whitefly outbreak. Soft, lush growth is easier for sap-sucking insects to feed on.</p>"""),
+<p>Irrigation is the other pillar. Summer water stress weakens a palm and increases button fall, which is a separate problem covered in <a href="/fruit-dropping/">button shedding and nut fall</a>. Do not over-fertilize with nitrogen during a whitefly outbreak. Soft, lush growth is easier for sap-sucking insects to feed on.</p>"""),
 ("lookalike", "Whitefly look-alikes: what else makes coconut leaves dirty or yellow", """
 <p>Not every black or yellow leaf is whitefly. Use this table before you decide.</p>
 """ + table(["Problem", "What you see", "How it differs from whitefly"], [
@@ -74,12 +74,12 @@ FAQ = [
     ("What is the best spray for whitefly on coconut?", "Experts advise a pesticide holiday rather than a broad insecticide, because spraying kills Encarsia guadeloupae, the parasitoid that does most of the work. Use traps and a 1% starch spray, and a registered biopesticide only as per the current label."),
     ("How do I remove sooty mould from coconut leaves?", "A 1% starch spray forms a film that flakes off and takes the sooty mould with it. Fixing the whitefly cause is what stops the mould coming back."),
     ("Can I use neem oil on coconut whitefly?", "Neem-based products are used in some integrated guidance for other coconut pests, but we have not verified a neem recommendation for whitefly in the primary sources we reviewed. Ask your KVK for the current local advice."),
-    ("Does whitefly cause button shedding or poor nut size?", "Whitefly does not directly drop nuts. Heavy infestation weakens the palm, and a weak palm is more likely to shed buttons. Start with our guide to <a href=\"/fruit-setting/\">button shedding</a> to rule out other causes."),
+    ("Does whitefly cause button shedding or poor nut size?", "Whitefly does not directly drop nuts. Heavy infestation weakens the palm, and a weak palm is more likely to shed buttons. Start with our guide to <a href=\"/fruit-dropping/\">button shedding</a> to rule out other causes."),
     ("Which natural enemies control whitefly on coconut?", "The parasitoid wasp Encarsia guadeloupae attacks the rugose spiralling whitefly, with reported parasitism of 40 to 80 per cent (CDB, 2024). Protecting it is the main reason for the pesticide holiday."),
 ]
 PAS = ["rugose spiralling whitefly coconut", "coconut whitefly control", "coconut leaves black sooty mould", "white spiral under coconut leaf", "Bondar's nesting whitefly coconut",
        "Encarsia guadeloupae coconut", "yellow sticky trap coconut", "starch spray for sooty mould", "coconut leaf pests India", "Isaria fumosorosea coconut whitefly"]
-RELATED = [("/fruit-setting/", "Button shedding and nut fall", "Why young nuts drop and how to tell the causes apart."),
+RELATED = [("/fruit-dropping/", "Button shedding and nut fall", "Why young nuts drop and how to tell the causes apart."),
            ("/yellow-leaves/", "Yellowing and deficiencies", "Read leaf colour patterns before you buy any input."),
            ("/pests-and-diseases/", "Pest and disease clinic", "Every coconut pest and disease in one place.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut.",

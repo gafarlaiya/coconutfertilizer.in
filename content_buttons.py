@@ -1,12 +1,12 @@
 from article import table, callout, steps, checks, cards
 
-PATH = "/fruit-setting/"
+PATH = "/fruit-dropping/"
 KICKER = "Problem guide"
-H1 = "Coconut Fruit Setting Problems: Button Shedding, Flowers Falling and Nut Drop"
-TITLE = "Coconut Fruit Setting Problem: Flowers and Nuts Falling | CoconutFertilizer.in"
-DESC = "Coconut flowers but no fruit set, buttons and young nuts falling? Causes: normal shedding, water stress, potassium and boron shortage, pests and Mahali. A diagnostic key and an evidence-based fix plan."
+H1 = "Coconut Fruit Dropping: Button Shedding and Nut Fall, Causes and Fixes"
+TITLE = "Coconut Fruit Dropping: Button Shedding and Nut Fall | CoconutFertilizer.in"
+DESC = "Coconut nuts and buttons falling? Find the cause: water stress, potassium and boron shortage, soil pH, mite, rats or Mahali, with a button dissection test and fix plan."
 HERO = ("A coconut spadix with young green buttons and some fallen buttons on the ground", "Bunch with buttons at several sizes; second shot of fallen buttons cut open to check for pest or rot.")
-QUICK = ("Poor fruit setting in coconut means the flowers open but few turn into nuts: buttons, flowers or young nuts fall. Some button shedding is normal: course notes report that only about 2 to 40 per cent of female flowers reach maturity. It becomes a problem when most buttons and small nuts fall. "
+QUICK = ("Fruit dropping means buttons (tiny nuts) or young nuts fall from the bunch. Some button shedding is normal: course notes report that only about 2 to 40 per cent of female flowers reach maturity. It becomes a problem when most buttons and small nuts fall. "
          "The usual causes are summer water stress, potassium and boron shortage, poor pollination, soil that is too acid or too alkaline, and pests or Mahali. "
          "Open a few fallen buttons, note their size and what the cut surface looks like, then match them to the key below before spending on inputs.")
 
@@ -15,9 +15,8 @@ SECTIONS = [
 <p>Yes, to a degree. A coconut palm in regular bearing produces roughly one flower spike, called a spadix, from the base of each new leaf, about twelve a year. Each spadix carries thousands of male flowers and only a few hundred female flowers at the base. The female flowers are the buttons. Published botany notes say that generally not more than 2 to 40 per cent of the female flowers reach maturity under normal conditions (eAgri course notes, ICAR/State Agriculture Universities).</p>
 <p>So a garden that sheds many buttons is not automatically sick. The palm sets more flowers than it can carry, and it lets the weakest go. The question to ask is whether this year is worse than usual for your palms, and whether the fall extends to larger nuts, where it is no longer routine.</p>
 <p>There is a timing rule that helps. Female flowers become receptive around 19 to 20 days after the spathe opens. Pollen must reach them in that window. In tall palms the male phase finishes before the female phase begins within one spadix, so pollen has to come from another spadix or another palm, carried by wind and insects. Dwarf palms are more often self-pollinating. This is why a garden with weak insect activity, a long rainy spell during flowering, or very few palms nearby can lose more buttons than expected.</p>"""),
-("setting", "Fruit setting problem: the same issue in farmers' words", """
-<p>Farmers describe this problem in many ways, and all of them usually lead here. <b>Coconut fruit setting problem</b>, <b>flowers falling without fruit</b>, <b>nuts not forming</b>, <b>coconut tree flowers but no fruit</b>, <b>small nuts dropping</b>, <b>tender nuts falling</b>, <b>bunch with only a few nuts</b>: in each case the palm has flowered, but the female flowers (buttons) or young nuts have not been retained. That is fruit setting failure, and the causes and fixes on this page apply.</p>
-<p>The test is simple. If the palm never produces flower spikes, go to <a href="/not-flowering/">coconut tree not flowering</a>. If spikes appear and open, but the bunch carries few or no nuts, stay here. If nuts form but stay small or empty, see <a href="/small-nuts/">small nuts</a>.</p>"""),
+("scope", "Is it dropping or poor setting?", """
+<p>Farmers say <b>nuts falling</b>, <b>buttons dropping</b>, <b>tender nuts falling</b>, <b>young coconuts falling off</b> or <b>premature nut fall</b>. All of these are fruit dropping, and this page covers them. If instead the flowers open but few nuts ever form, the issue is pollination and setting: see <a href="/fruit-setting/">coconut fruit setting problems</a>. If the palm gives no flower spikes at all, see <a href="/not-flowering/">not flowering</a>. If nuts stay on but stay small or empty, see <a href="/small-nuts/">small nuts</a>.</p>"""),
 ("causes", "The main causes of button shedding and immature nut fall", """
 <p>Sources agree that there is no single cause. The list below is ordered roughly from the most common to the least, but your own diagnosis matters more than any ranking.</p>
 """ + cards([
@@ -68,8 +67,7 @@ SECTIONS[4] = ("plan", "A practical fix plan, step by step", """
 ]))
 
 FAQ = [
-    ("Why does my coconut tree flower but not set fruit?", "The palm may be flowering normally but losing female flowers to pollination failure, water stress, potassium or boron shortage, poor soil pH, mites or Mahali. Normally only about 2 to 40 per cent of female flowers reach maturity."),
-    ("How can I improve fruit setting in coconut?", "Irrigate regularly, apply the balanced NPK dose with full potash, correct soil pH, add boron only as recommended locally, and control mite and rats. There is no single spray that fixes setting."),
+    ("Why are young coconuts falling from my tree?", "Nuts that fall small to medium size usually point to moisture stress, potassium or boron shortage, soil pH problems, mite or Mahali. Dissect fallen nuts and use the table above."),
     ("Why are my coconut flowers drying and falling?", "Dry or falling flowers and buttons are usually moisture stress, nutrient shortage, failed pollination or pests. Dissect fallen buttons to find which."),
     ("Why are my coconut buttons falling off?", "Common causes are moisture stress, shortage of potassium or boron, soil pH that is too acid or alkaline, poor pollination and pests such as the eriophyid mite. Dissect fallen buttons to narrow it down (TNAU; CPCRI)."),
     ("How many buttons fall naturally?", "Generally not more than 2 to 40 per cent of female flowers reach maturity under normal conditions, so a high fall rate can still be within the normal range (eAgri course notes)."),
@@ -80,9 +78,9 @@ FAQ = [
     ("What is the best fertilizer to stop button shedding?", "There is no single product. Apply the balanced NPK dose with full potash, correct pH, irrigate regularly and add boron as recommended locally."),
     ("Does whitefly cause button shedding?", "Not directly, but a heavy whitefly attack weakens the palm. See <a href=\"/whitefly/\">whitefly on coconut</a>."),
 ]
-PAS = ["coconut fruit setting problem", "coconut flowers falling without fruit", "coconut tree flowers but no fruit", "how to increase fruit set in coconut", "coconut button shedding remedy", "coconut nut fall causes", "coconut tender nuts falling", "borax for coconut tree", "coconut flowers falling", "why coconuts fall before maturity",
-       "coconut tree buttons drying", "potash for coconut", "Mahali disease coconut", "coconut fruit setting problems"]
-RELATED = [("/small-nuts/", "Small nuts and poor nut size", "Why nuts stay small and how to improve size."),
+PAS = ["coconut fruit dropping", "coconut nuts falling", "premature nut fall coconut", "tender coconut falling", "coconut button shedding remedy", "coconut nut fall causes", "borax for coconut tree", "coconut flowers falling", "why coconuts fall before maturity",
+       "coconut tree buttons drying", "potash for coconut", "Mahali disease coconut", "why coconuts fall before maturity"]
+RELATED = [("/fruit-setting/", "Fruit setting problems", "Flowers open but few nuts form."), ("/small-nuts/", "Small nuts and poor nut size", "Why nuts stay small and how to improve size."),
            ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses per palm and per acre from institutional sources."),
            ("/whitefly/", "Whitefly on coconut", "Identify it and manage sooty mould.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut.",

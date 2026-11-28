@@ -29,8 +29,8 @@ ICON = {
 from pages import PAGES, HOME_PROBLEMS, HOME_TOOLS, JOURNEY, BENTO, NAV, BOTTOM
 import page_calc
 import article
-import content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic
-ARTICLES = [content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic]
+import content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic, content_fruitset
+ARTICLES = [content_fruitset, content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic]
 
 BUILT_PAGES = {page_calc.PATH} | {a.PATH for a in ARTICLES}   # paths with a real content builder; everything else in PAGES is a draft placeholder
 
@@ -164,7 +164,7 @@ if __name__ == "__main__":
     RED = [("/pests-and-diseases/rugose-spiralling-whitefly/", "/whitefly/"), ("/pests-and-diseases/coconut-bud-rot/", "/bud-rot/"), ("/pests-and-diseases/coconut-root-wilt/", "/root-wilt/"),
            ("/pests-and-diseases/red-palm-weevil/", "/red-palm-weevil/"), ("/pests-and-diseases/coconut-eriophyid-mite/", "/eriophyid-mite/"),
            ("/coconut-fertilizer-schedule-and-calculator/", "/coconut-fertilizer/"), ("/nutrition-and-fertilizer/", "/coconut-fertilizer/"),
-           ("/coconut-button-shedding-and-nut-fall/", "/fruit-setting/"), ("/button-shedding/", "/fruit-setting/"), ("/coconut-small-nuts-and-poor-nut-size/", "/small-nuts/"),
+           ("/coconut-button-shedding-and-nut-fall/", "/fruit-dropping/"), ("/button-shedding/", "/fruit-dropping/"), ("/coconut-small-nuts-and-poor-nut-size/", "/small-nuts/"),
            ("/coconut-tree-not-flowering-or-bearing/", "/not-flowering/"), ("/coconut-slow-growth-and-stunted-palms/", "/slow-growth/"),
            ("/coconut-nutrient-deficiency-and-yellowing/", "/yellow-leaves/"), ("/organic-coconut-and-biostimulants/", "/coconut-biostimulant/")]
     open(os.path.join(DIST, "_redirects"), "w").write("".join(f"{a} {b} 301\n" for a, b in RED))

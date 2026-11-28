@@ -8,7 +8,7 @@ NAV = [("/grow-coconut/", "Grow"), ("/coconut-fertilizer/", "Fertilizer"), ("/ir
 BOTTOM = [("/", "Home", "home"), ("/pests-and-diseases/", "Diagnose", "diag"),
           ("/coconut-fertilizer/", "Fertilizer", "calc"), ("/farmer-tools/", "Farm", "farm"), ("/learn-and-ask/", "Ask", "ask")]
 
-HOME_PROBLEMS = [("Leaves turning yellow", "/yellow-leaves/"), ("Nuts falling", "/fruit-setting/"),
+HOME_PROBLEMS = [("Leaves turning yellow", "/yellow-leaves/"), ("Nuts falling", "/fruit-dropping/"),
                  ("Low yield", "/grow-coconut/"), ("Fertilizer planning", "/coconut-fertilizer/"),
                  ("Water and irrigation", "/irrigation-and-soil/"), ("Pest or disease problem", "/pests-and-diseases/")]
 
@@ -88,7 +88,8 @@ _L = [
     P("/not-flowering/", "Not flowering", "Coconut Tree Not Flowering or Bearing", "Reasons a mature palm does not flower.", ["Why no flowers?"], parent="/grow-coconut/", keywords=["coconut tree not flowering"]),
     P("/slow-growth/", "Slow growth", "Slow Growth and Stunted Coconut Palms", "Why a palm grows slowly.", ["Why slow growth?"], parent="/grow-coconut/", keywords=["coconut slow growth"]),
     P("/small-nuts/", "Small nuts", "Small Coconut Nuts and Poor Nut Size", "Why nuts stay small and how to improve size.", ["Why are nuts small?"], parent="/grow-coconut/", keywords=["small coconut nuts"]),
-    P("/fruit-setting/", "Fruit setting and button shedding", "Coconut Fruit Setting Problems and Button Shedding", "Why flowers and young nuts drop and how to tell the causes apart.", ["Why do buttons fall?"], parent="/grow-coconut/", keywords=["coconut button shedding"]),
+    P("/fruit-setting/", "Fruit setting", "Coconut Fruit Setting Problems", "Flowers open but few nuts form.", ["Why no nuts set?"], parent="/grow-coconut/", keywords=["coconut fruit setting problem"]),
+    P("/fruit-dropping/", "Fruit dropping", "Coconut Fruit Dropping and Button Shedding", "Why buttons and young nuts fall and how to tell the causes apart.", ["Why do buttons fall?"], parent="/grow-coconut/", keywords=["coconut button shedding"]),
     P("/eriophyid-mite/", "Eriophyid mite", "Coconut Eriophyid Mite", "Symptoms on nuts, spread and official management of the coconut eriophyid mite.",
       ["How do I recognise mite damage on nuts?", "How does it spread?", "What do official sources recommend?", "How do I avoid confusing it with nutrient problems?"],
       parent="/pests-and-diseases/", keywords=["coconut eriophyid mite"]),

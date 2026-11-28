@@ -67,7 +67,7 @@ FAQ = [
 ]
 PAS = ["coconut nuts small size reason", "barren coconut nuts remedy", "increase coconut size", "coconut fruit not filling", "potash and borax for coconut", "coconut nut size fertilizer",
        "empty coconut shell no water", "coconut tree poor yield", "coconut water less in nuts", "14th frond leaf test coconut"]
-RELATED = [("/fruit-setting/", "Button shedding and nut fall", "Why young nuts drop."),
+RELATED = [("/fruit-dropping/", "Button shedding and nut fall", "Why young nuts drop."),
            ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses per palm and per acre."),
            ("/eriophyid-mite/", "Eriophyid mite", "Nut damage you may mistake for nutrition.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut.",

@@ -56,7 +56,7 @@ PAS = ["biostimulant for coconut tree", "humic acid for coconut", "seaweed extra
        "mycorrhiza coconut", "organic booster for coconut", "best tonic for coconut tree", "coconut growth promoter"]
 RELATED = [("/organic-coconut-farming/", "Organic coconut farming", "Manure, mulch and green manure."),
            ("/coconut-fertilizer/", "Coconut fertilizer", "Doses and calculator."),
-           ("/fruit-setting/", "Fruit setting problems", "Causes of flower and nut drop.")]
+           ("/fruit-dropping/", "Fruit setting problems", "Causes of flower and nut drop.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut (biofertilizer doses).",
            "TNAU Crop Production Guide, coconut (biofertilizers).",
            "CABI (2017). Humic acid and coconut seedling vigour (nursery study).",
