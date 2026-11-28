@@ -8,19 +8,34 @@ function ex(name, o, perPalm, perAcre) {
   Object.keys(perPalm).forEach(k => near(r.perPalm[k], perPalm[k], 0.01, `${name} ${k} kg/palm`));
   Object.keys(perAcre).forEach(k => near(r.perAcre[k], perAcre[k], 0.35, `${name} ${k} kg/acre`));   // research file rounds per-palm values first
 }
-ex("ex1 20-yr tall Kerala", { N: 500, P: 320, K: 1200, palms: 71.6, soilP: "low" }, { urea: 1.09, ssp: 2.0, mop: 2.0 }, { urea: 77.8, ssp: 143.2, mop: 143.2 });
-ex("ex2 hybrid TN", { N: 1000, P: 500, K: 2000, palms: 70.8, soilP: "low" }, { urea: 2.17, ssp: 3.13, mop: 3.33 }, { urea: 153.9, ssp: 221.3, mop: 236.0 });
-ex("ex3 dwarf Karnataka triangular", { N: 500, P: 320, K: 1200, palms: 80.1, soilP: "low" }, { urea: 1.09, ssp: 2.0, mop: 2.0 }, { urea: 87.1, ssp: 160.2, mop: 160.2 });
-ex("ex4 young 2-yr", { N: 160, P: 120, K: 405, palms: 71.6, soilP: "low" }, { urea: 0.35, ssp: 0.75, mop: 0.68 }, { urea: 24.9, ssp: 53.7, mop: 48.3 });
-ex("ex5 hybrid Konkan DAP mode", { N: 1000, P: 500, K: 2000, palms: 71.6, soilP: "low", mode: "dap" }, { dap: 1.09, urea: 1.75, mop: 3.33 }, { dap: 77.8, urea: 125.2, mop: 238.5 });
-ex("ex6 INM green manure", { N: 500, P: 320, K: 1200, palms: 71.6, soilP: "low", greenManure: true }, { urea: 0.76, ssp: 2.0, mop: 2.0 }, { urea: 54.5, ssp: 143.2, mop: 143.2 });
-
-// soil P rule (research section 17.1)
-near(C.calculate({ N: 500, P: 320, K: 1200, palms: 1, soilP: "high" }).perPalm.ssp, 0, 1e-9, "soil P > 20 ppm gives no phosphate");
-near(C.calculate({ N: 500, P: 320, K: 1200, palms: 1, soilP: "mid" }).perPalm.ssp, 1.0, 1e-9, "soil P 10-20 ppm halves phosphate");
-near(C.calculate({ N: 500, P: 320, K: 1200, palms: 1, soilP: "unknown" }).perPalm.ssp, 2.0, 1e-9, "unknown soil P applies the full dose");
-// DAP mode with no P never goes negative
-near(C.calculate({ N: 500, P: 320, K: 1200, palms: 1, soilP: "high", mode: "dap" }).perPalm.urea, 1.087, 0.001, "DAP mode, P skipped: all N from urea");
+const P1 = C.SPACING.sq75.acre;
+ex("ex1 adult tall", { N: 500, P: 320, K: 1200, palms: P1 }, { urea: 1.087, ssp: 2.0, mop: 2.0 }, { urea: 1.087 * P1, ssp: 2.0 * P1, mop: 2.0 * P1 });
+ex("ex2 hybrid", { N: 1000, P: 500, K: 2000, palms: P1 }, { urea: 2.174, ssp: 3.125, mop: 3.333 }, { urea: 2.174 * P1, ssp: 3.125 * P1, mop: 3.333 * P1 });
+ex("ex4 young 2-yr", { N: 160, P: 120, K: 405, palms: P1 }, { urea: 0.348, ssp: 0.75, mop: 0.675 }, { urea: 0.348 * P1, ssp: 0.75 * P1, mop: 0.675 * P1 });
+// DAP cross-contribution: DAP N must reduce urea
+const dr = C.calculate({ N: 1000, P: 500, K: 2000, palms: 1, mode: "dap" });
+near(dr.perPalm.dap, 1.087, 0.001, "DAP kg for 500 g P2O5");
+near(dr.perPalm.urea, 1.7486, 0.001, "urea reduced by DAP nitrogen");
+near(dr.supplied.N, 1000, 0.5, "DAP mode supplies the full N target");
+near(dr.supplied.P, 500, 0.5, "DAP mode supplies the full P2O5 target");
+// DAP oversupply warning (young palm with high P relative to N)
+const ov = C.calculate({ N: 50, P: 200, K: 100, palms: 1, mode: "dap" });
+if (!ov.warnings.length) { fails++; console.log("FAIL DAP N oversupply must warn"); } else console.log("ok   DAP N oversupply warns");
+// No hidden adjustments: soil-P and green-manure options must not change the result
+const base = C.calculate({ N: 500, P: 320, K: 1200, palms: 1 });
+const adj = C.calculate({ N: 500, P: 320, K: 1200, palms: 1, soilP: "high", greenManure: true });
+near(adj.perPalm.ssp, base.perPalm.ssp, 1e-12, "soil P option does not change phosphate");
+near(adj.perPalm.urea, base.perPalm.urea, 1e-12, "green manure option does not reduce urea");
+// spacing geometry
+near(C.SPACING.sq75.ha, 177.78, 0.01, "7.5 m square palms/ha");
+near(C.SPACING.sq75.acre, 71.95, 0.01, "7.5 m square palms/acre");
+near(C.SPACING.tri75.ha, 205.28, 0.01, "7.5 m triangular palms/ha");
+near(C.SPACING.tri75.acre, 83.08, 0.01, "7.5 m triangular palms/acre");
+near(C.SPACING.sq9.acre, 49.97, 0.01, "9 m square palms/acre");
+// CPCRI fertigation arithmetic (documented discrepancy)
+const one = { N: 70 * 0.46 + 60 * 0.18, P: 60 * 0.46, K: 170 * 0.6 };
+near(one.N * 7, 301, 0.5, "7 applications N"); near(one.P * 7, 193.2, 0.5, "7 applications P2O5"); near(one.K * 7, 714, 0.5, "7 applications K2O");
+near(one.N * 6, 258, 0.5, "6 applications N"); near(one.K * 6, 612, 0.5, "6 applications K2O");
 
 // presets and ages
 const d = (p, a) => C.doseFor(p, a);

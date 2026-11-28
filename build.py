@@ -114,13 +114,14 @@ def draft_page(p):
 
 def home():
     problems = "".join(f'<a class="card problem" href="{h}"><span class="n">{i + 1}</span>{esc(t)}</a>' for i, (t, h) in enumerate(HOME_PROBLEMS))
-    tools = "".join(f'<a class="card" href="{h}"><span class="tag">Tool</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>' for t, d, h in HOME_TOOLS)
+    tools = "".join((f'<a class="card" href="{h}"><span class="tag">{st}</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>' if st in ("Beta", "Guide")
+                     else f'<div class="card"><span class="tag">Coming soon</span><h3>{esc(t)}</h3><p>{esc(d)}</p></div>') for t, d, h, st in HOME_TOOLS)
     journey = "".join(f"<li>{esc(s)}</li>" for s in JOURNEY)
     bento = "".join(f'<a class="card {w}" href="{h}"><h3>{esc(t)}</h3><p>{esc(d)}</p></a>' for t, d, h, w in BENTO)
     body = f"""<section class="hero"><div class="container"><div>
 <h1>Everything You Need to Grow a Better Coconut Farm.</h1>
 <p class="lead">Scientific cultivation guidance, fertilizer planning, disease diagnosis, irrigation, farm economics and market information, all in one place.</p>
-<div class="actions"><a class="btn btn-primary" href="/farmer-tools/">Explore My Coconut Farm</a><a class="btn btn-ghost" href="/learn-and-ask/">Find a Farming Solution</a></div></div>
+<div class="actions"><a class="btn btn-primary" href="/farmer-tools/">Explore farmer tools</a><a class="btn btn-ghost" href="/learn-and-ask/">Find a Farming Solution</a></div></div>
 {media('image', '/', 'Wide coconut plantation landscape, natural light', prio='P1')}</div></section>
 <section class="section"><div class="container"><h2>What do you need help with today?</h2><div class="grid g6">{problems}</div></div></section>
 <section class="section alt"><div class="container"><h2>Farmer tools</h2><div class="grid g3">{tools}</div></div></section>

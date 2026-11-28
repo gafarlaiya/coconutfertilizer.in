@@ -17,13 +17,13 @@
   }
 
   fillSelect($("preset"), Object.keys(C.PRESETS).map(function (k) { return { k: k, l: C.PRESETS[k].label }; }), "k", "l", "cpcri");
-  fillSelect($("spacing"), Object.keys(C.SPACING).map(function (k) { return { k: k, l: C.SPACING[k].label }; }), "k", "l", "sq75_cpcri");
+  fillSelect($("spacing"), Object.keys(C.SPACING).map(function (k) { return { k: k, l: C.SPACING[k].label }; }), "k", "l", "sq75");
   var ageSel = $("age");
   for (var a = 1; a <= 10; a++) { var o = el("option", a === 10 ? "10 years or more" : a + (a === 1 ? " year" : " years")); o.value = a; ageSel.appendChild(o); }
   ageSel.value = "10";
-  $("palms").value = C.SPACING.sq75_cpcri.acre;
+  $("palms").value = C.SPACING.sq75.acre.toFixed(1);
 
-  $("spacing").addEventListener("change", function () { $("palms").value = C.SPACING[$("spacing").value].acre; render(); });
+  $("spacing").addEventListener("change", function () { $("palms").value = C.SPACING[$("spacing").value].acre.toFixed(1); $("spacing-note").textContent = C.SPACING[$("spacing").value].src + "."; render(); });
   form.addEventListener("input", render);
   form.addEventListener("change", render);
   form.addEventListener("submit", function (e) { e.preventDefault(); render(); });
@@ -37,17 +37,11 @@
     var d = C.doseFor($("preset").value, age);
     if (!d) { out.appendChild(el("p", "This source gives no dose for a palm of this age. Choose another source or age.", "calc-msg")); return; }
     if (d.missing) { out.appendChild(el("p", "This source gives no separate dose for year " + age + " (its nearest listed age is year " + d.usedAge + "). Choose another source or age.", "calc-msg")); return; }
-    var r = C.calculate({ N: d.npk[0], P: d.npk[1], K: d.npk[2], palms: palms, soilP: $("soilp").value, mode: $("mode").value, greenManure: $("gm").checked });
+    var r = C.calculate({ N: d.npk[0], P: d.npk[1], K: d.npk[2], palms: palms, mode: $("mode").value });
 
     out.appendChild(el("h3", "Your result"));
     out.appendChild(el("p", "Source: " + preset.label + " (" + preset.src + "). Published dose for this age: N " + d.npk[0] + " : P₂O₅ " + d.npk[1] + " : K₂O " + d.npk[2] + " g per palm per year." + (d.note ? " " + d.note : ""), "calc-src"));
-    if (r.pFactor !== 1 || $("gm").checked) {
-      var adj = [];
-      if ($("gm").checked) adj.push("nitrogen reduced by 30% for basin green manure");
-      if (r.pFactor === 0) adj.push("phosphate skipped because soil phosphorus is above 20 ppm");
-      if (r.pFactor === 0.5) adj.push("phosphate halved because soil phosphorus is 10 to 20 ppm");
-      out.appendChild(el("p", "Adjusted dose used: N " + Math.round(r.adjusted.N) + " : P₂O₅ " + Math.round(r.adjusted.P) + " : K₂O " + Math.round(r.adjusted.K) + " g per palm (" + adj.join("; ") + ").", "calc-src"));
-    }
+    r.warnings.forEach(function (w) { out.appendChild(el("p", w, "calc-warn")); });
     var names = { urea: "Urea (46% N)", ssp: "Single super phosphate (16% P₂O₅)", dap: "DAP (18% N, 46% P₂O₅)", mop: "Muriate of potash (60% K₂O)" };
     var order = $("mode").value === "dap" ? ["dap", "urea", "mop"] : ["urea", "ssp", "mop"];
     var wrap = el("div", null, "tbl-wrap"), t = el("table", null, "tbl"), thead = el("thead"), hr = el("tr");
@@ -59,8 +53,8 @@
     });
     t.appendChild(tb); wrap.appendChild(t); out.appendChild(wrap);
     out.appendChild(el("p", "When to apply: " + preset.splits, "calc-src"));
-    out.appendChild(el("p", "Apply in the basin (basin sizes are below). The organic manure doses below are in addition to this.", "calc-src"));
-    out.appendChild(el("p", "These are published recommendations, not a prescription for your garden. A soil and leaf test can change them.", "calc-warn"));
+    out.appendChild(el("p", "Apply in the basin. Organic manures are covered separately below; no organic nutrient credit is subtracted here.", "calc-src"));
+    out.appendChild(el("p", "Calculated quantity based on the selected published recommendation, not a prescription for your garden. A soil and leaf test can change it. Per-acre figures use the palm count you entered.", "calc-warn"));
   }
   render();
 })();

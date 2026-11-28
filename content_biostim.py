@@ -27,7 +27,7 @@ SECTIONS = [
 ]) + callout("note", "Why we say &quot;not verified&quot;", "This site reports only what we could trace to a primary source. &quot;Not verified&quot; does not mean a product does not work. It means we found no controlled adult-palm evidence to quote. Where a product has a registration or a label claim, follow the label, and ask the supplier for trial data from coconut in your region.")),
 ("use", "How to use biofertilizers properly", """
 <p>Living products fail more often from poor handling than from poor design. Keep them in a cool, shaded place and use them before the expiry date. Mix them into moist farmyard manure or compost, not into dry soil or alongside chemical fungicides, and apply them in the basin soil, then irrigate lightly. Do not mix them with strong fertilizers, because high salt concentrations harm the organisms.</p>
-<p>The CPCRI/CDB doses above are per palm per year and are an addition to the normal NPK dose, not a substitute. Integrated nutrient management means using organic manure, green manure, biofertilizers and chemical fertilizer together so that each does a part of the job. The CPCRI sources credit green manure with replacing up to 30% of chemical nitrogen, which is a much better documented saving than any biostimulant offers.</p>
+<p>The CPCRI/CDB doses above are per palm per year and are an addition to the normal NPK dose, not a substitute. Integrated nutrient management means using organic manure, green manure, biofertilizers and chemical fertilizer together so that each does a part of the job. CDB reports that incorporated green manure can replace part of the chemical nitrogen, which has more published support than any biostimulant.</p>
 """ + steps([
     ("Fix the basics first", "Balanced NPK with full potash, 50 kg manure, irrigation and the right soil pH."),
     ("Add green manure", "Sow 100 g cowpea or sunnhemp per basin at monsoon onset and incorporate at flowering."),
@@ -50,7 +50,7 @@ FAQ = [
     ("What is PSB for coconut?", "Phosphate-solubilising bacteria that make soil phosphorus more available. The dose is 25 g per seedling and 50 to 100 g per palm."),
     ("Can I mix biofertilizer with urea?", "No. Strong fertilizers and chemical fungicides can kill the organisms. Mix with moist manure and apply separately."),
     ("Are amino acid sprays useful for coconut?", "We found no controlled coconut trial, so the benefit is not verified."),
-    ("What helps coconut more than a biostimulant?", "Regular irrigation, the full potash dose, organic manure and green manuring. The CPCRI sources credit green manure with replacing up to 30% of chemical nitrogen."),
+    ("What helps coconut more than a biostimulant?", "Regular irrigation, the full potash dose, organic manure and green manuring."),
 ]
 PAS = ["biostimulant for coconut tree", "humic acid for coconut", "seaweed extract coconut", "amino acid fertilizer coconut", "Azospirillum for coconut", "PSB for coconut tree",
        "mycorrhiza coconut", "organic booster for coconut", "best tonic for coconut tree", "coconut growth promoter"]

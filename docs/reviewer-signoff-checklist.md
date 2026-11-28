@@ -1,0 +1,11 @@
+# Reviewer sign-off checklist
+- [ ] Each calculator preset checked against the original publication (page or table recorded in docs/evidence-register.csv)
+- [ ] CPCRI fertigation schedule resolved or kept excluded
+- [ ] Boron statements on /fruit-setting/, /small-nuts/, /slow-growth/ approved or removed
+- [ ] Pencil-point mixture approved or removed
+- [ ] Phosphorus thresholds: conditions confirmed or left out
+- [ ] Green manure wording approved
+- [ ] Whitefly page: pesticide holiday, starch spray, Isaria statements approved
+- [ ] Biostimulant "not verified" statements accepted
+- [ ] Organic page quantities: alternative or additive status confirmed
+- [ ] Named reviewer and review date entered; only then remove noindex and add to sitemap

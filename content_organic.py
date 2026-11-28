@@ -6,7 +6,7 @@ H1 = "Organic Coconut Farming: Manure, Mulch, Green Manure and Pest Control"
 TITLE = "Organic Coconut Farming: Manure, Compost and Green Manure | CoconutFertilizer.in"
 DESC = "How to grow coconut with organic inputs: FYM, vermicompost, coir pith, husk burial, green manure and neem cake, with doses from ICAR-CPCRI, CDB and KAU."
 HERO = ("Coconut basin with a ring of compost, husk mulch and a green manure crop", "Overhead of one basin with compost, mulch and cowpea growing; second shot of husk burial trench.")
-QUICK = ("An adult coconut palm is given 50 kg farmyard manure or compost, or 10 to 20 kg vermicompost, per year in the basin. Sowing 100 g cowpea or sunnhemp per basin at monsoon onset can replace up to 30% of chemical nitrogen. "
+QUICK = ("An adult coconut palm is given 50 kg farmyard manure or compost, or 10 to 20 kg vermicompost, per year in the basin. Sowing 100 g cowpea or sunnhemp per basin at monsoon onset and incorporating it adds organic matter and some nitrogen (CDB reports it can replace part of the chemical nitrogen). "
          "Burying 100 to 300 husks or 25 kg coir pith per palm conserves moisture for years. Organic inputs build the soil but are low in potash, so a fully organic garden needs a deliberate plan for potassium.")
 
 SECTIONS = [
@@ -18,7 +18,7 @@ SECTIONS = [
 """ + table(["Input", "Dose and method", "Source"], [
     ["Farmyard manure or compost", "50 kg per adult palm per year in the basin", "ICAR-CPCRI and CDB (2020)"],
     ["Vermicompost", "10 to 20 kg per adult palm per year; analyses about 1.8% N, 0.21 to 0.3% P, 0.16 to 0.6% K", "CPCRI/CDB (2020)"],
-    ["Green manure", "Sow 100 g cowpea or sunnhemp per basin in May to June; incorporate at flowering in August to September; adds 15 to 25 kg biomass and can replace up to 30% of chemical N", "Malhotra et al. (2017); CDB (2018)"],
+    ["Green manure", "Sow 100 g cowpea or sunnhemp per basin in May to June; incorporate at flowering in August to September; adds 15 to 25 kg biomass; CDB reports it can replace part of the chemical N, depending on biomass and timing", "Malhotra et al. (2017); CDB (2018)"],
     ["Coir pith compost", "25 kg per palm per year; CPCRI recipe: 900 kg coir pith, 100 kg poultry manure, 5 kg lime, 5 kg rock phosphate", "KAU (2011); CPCRI"],
     ["Husk burial", "Bury 100 to 300 husks per palm, concave side up, in trenches 1.5 to 2.0 m from the trunk; effect lasts 5 to 7 years", "KAU (2011); CDB (2025)"],
     ["Basin mulch", "100 husks, 15 dried fronds or 10 cm coir pith over a 1.8 m basin from October to May", "CDB (2025); KAU (2011)"],
@@ -45,7 +45,7 @@ FAQ = [
     ("How much organic manure does a coconut tree need?", "An adult palm needs 50 kg farmyard manure or compost, or 10 to 20 kg vermicompost, per year in the basin (ICAR-CPCRI and CDB, 2020)."),
     ("Can I grow coconut fully organically?", "Yes, but potassium is the challenge. Manures supply less potash than the 1,200 g K2O an adult palm needs each year, so plan for it and test regularly."),
     ("Is coconut husk burial useful?", "Yes. Burying 100 to 300 husks per palm in trenches holds moisture and the effect lasts for years (KAU, 2011; CDB, 2025)."),
-    ("How does green manure help coconut?", "Sowing cowpea or sunnhemp in the basin and incorporating it at flowering can replace up to 30% of chemical nitrogen (CDB, 2018)."),
+    ("How does green manure help coconut?", "CDB (2018) reports that cowpea or sunnhemp incorporated at flowering can replace part of the chemical nitrogen. The saving depends on biomass and timing, so do not cut your urea by a fixed percentage without advice."),
     ("How much neem cake for coconut?", "Doses depend on purpose. The sources give 5 kg per palm in mite and disease programmes, and 250 g with sand in leaf axils for rhinoceros beetle."),
     ("What is coir pith compost?", "Coir pith composted with poultry manure, lime and rock phosphate. Apply 25 kg per palm per year (KAU, 2011; CPCRI)."),
     ("Does vermicompost give enough nutrients for coconut?", "It gives about 1.8% N, 0.21 to 0.3% P and 0.16 to 0.6% K, so it builds soil but cannot cover the potash need alone."),

@@ -8,16 +8,17 @@ NAV = [("/grow-coconut/", "Grow"), ("/coconut-fertilizer/", "Fertilizer"), ("/ir
 BOTTOM = [("/", "Home", "home"), ("/pests-and-diseases/", "Diagnose", "diag"),
           ("/coconut-fertilizer/", "Fertilizer", "calc"), ("/farmer-tools/", "Farm", "farm"), ("/learn-and-ask/", "Ask", "ask")]
 
-HOME_PROBLEMS = [("Leaves turning yellow", "/yellow-leaves/"), ("Nuts falling", "/yellow-leaves/"),
+HOME_PROBLEMS = [("Leaves turning yellow", "/yellow-leaves/"), ("Nuts falling", "/fruit-setting/"),
                  ("Low yield", "/grow-coconut/"), ("Fertilizer planning", "/coconut-fertilizer/"),
                  ("Water and irrigation", "/irrigation-and-soil/"), ("Pest or disease problem", "/pests-and-diseases/")]
 
-HOME_TOOLS = [("Fertilizer calculator", "Plan nutrition per palm and per acre from cited recommendations.", "/coconut-fertilizer/"),
-              ("Irrigation planner", "Estimate water need by palm age, season and system.", "/irrigation-and-soil/"),
-              ("Palm population calculator", "Palms per acre for your spacing, with a practical count.", "/coconut-spacing-and-plants-per-acre/"),
-              ("Soil report interpreter", "Read a soil or leaf report and know what to test next.", "/coconut-fertilizer/"),
-              ("Farm profit calculator", "Cost per nut, break-even yield and cash flow.", "/intercropping-and-income/"),
-              ("Disease identifier", "Compare symptoms before you decide on a remedy.", "/pests-and-diseases/")]
+# (title, description, link, status). Only "Beta" tools exist; the rest are planned and are not presented as working.
+HOME_TOOLS = [("Fertilizer calculator", "Calculate fertilizer quantities from a selected published recommendation. Awaiting reviewer sign-off.", "/coconut-fertilizer/", "Beta"),
+              ("Palm population calculator", "Palms per acre from spacing and layout.", "/coconut-spacing-and-plants-per-acre/", "Planned"),
+              ("Irrigation planner", "Water need by palm age, season and system, once regional data is verified.", "/irrigation-and-soil/", "Planned"),
+              ("Soil and leaf report explainer", "Read a soil or leaf report and know what to test next.", "/coconut-fertilizer/", "Planned"),
+              ("Farm budget calculator", "Cost per nut, break-even yield and cash flow from your own figures.", "/intercropping-and-income/", "Planned"),
+              ("Symptom guide", "Compare symptoms across the problem guides before you decide on a remedy.", "/pests-and-diseases/", "Guide")]
 
 JOURNEY = ["Choose land", "Select seedlings", "Plant", "Establish", "Manage nutrition", "Irrigate", "Protect", "Harvest", "Market"]
 
@@ -114,7 +115,7 @@ _L = [
       tools=["Intercropping planner", "Farm profit calculator"], keywords=["coconut intercropping", "coconut farming profit per acre"]),
     P("/farmer-tools/", "Farmer Tools", "Coconut Farmer Tools", "Calculators and planners for fertilizer, irrigation, spacing, soil reports and farm economics.",
       ["Which tool do I need first?", "Can I use tools without registering?"],
-      tools=["Fertilizer calculator", "Irrigation planner", "Palm population calculator", "Soil report interpreter", "Farm profit calculator", "Crop calendar", "My Coconut Farm records"]),
+      tools=["Fertilizer calculator", "Irrigation planner", "Palm population calculator", "Soil report interpreter", "Farm profit calculator", "Crop calendar"]),
     P("/market-and-schemes/", "Market & Schemes", "Coconut Market Information and Government Schemes",
       "Dated market data with its source, and government schemes shown only after verification.",
       ["What are copra and coconut prices in my market, and from which source and date?", "Which Coconut Development Board and state schemes can I apply for?", "What are the eligibility rules and documents?"],

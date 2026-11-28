@@ -7,7 +7,7 @@ TITLE = "Whitefly on Coconut: Identify, Stop Sooty Mould, Control | CoconutFerti
 DESC = "Spiral white rings and black sooty mould on coconut leaves? Identify rugose spiralling and Bondar's nesting whitefly, protect natural enemies and manage them without panic spraying."
 HERO = ("Underside of a coconut leaflet showing a spiral egg ring of rugose spiralling whitefly", "Close macro of the leaflet underside with a spiral wax egg pattern; second shot of black sooty mould on upper leaflets.")
 QUICK = ("White waxy spirals under the leaflets and black, sticky leaves point to whitefly. In India the two common ones on coconut are the rugose spiralling whitefly and Bondar's nesting whitefly. "
-         "ICAR-CPCRI advises a pesticide holiday, because broad insecticides kill the parasitoid Encarsia guadeloupae that does most of the control. Use yellow sticky traps, a 1% starch spray to loosen sooty mould, "
+         "ICAR-CPCRI and CDB advise a pesticide holiday, because broad insecticides kill the parasitoid Encarsia guadeloupae that does most of the control. Use yellow sticky traps, a 1% starch spray to loosen sooty mould, "
          "keep palms well fed and watered, and use only products registered for coconut, as per the current label.")
 
 SECTIONS = [
@@ -61,7 +61,7 @@ SECTIONS[4] = ("manage", "Step-by-step management that works with nature", """
     ("Wash off sooty mould with a 1% starch spray", "A 1% starch solution dries into a thin film that flakes off and carries the sooty mould with it, restoring light to the leaflet (CDB/CPCRI guidance). Spray the affected leaflets from below and above on a dry, sunny day."),
     ("Keep ants off the fronds", "Ants farm honeydew-producing insects and chase away their enemies. Keep the trunk and basin free of ant trails."),
     ("Prune only badly infested lower leaves", "Remove and destroy a heavily infested lower frond, rather than leaving it to drop wax and insects on the palm below."),
-    ("Consider a registered biopesticide", "<i>Isaria fumosorosea</i> 5% SC (NBAIR Pfu-5) is a fungal product registered with CIB&amp;RC for whitefly, at 1,000 ml in 1,000 L of water per hectare, as per the current label. Confirm the registration for coconut with your supplier before use."),
+    ("Consider a registered biopesticide", "<i>Isaria fumosorosea</i> 5% SC (NBAIR Pfu-5) is a fungal product listed as registered by CIB&amp;RC in the register we reviewed (2026). We have not verified the exact crop, pest and dose on its current label, so we give no dose here. Read the label and ask your KVK before use."),
     ("Feed and water on schedule", "Follow a balanced fertilizer split and irrigate through summer so the palm keeps its strength."),
     ("Keep monitoring", "Check the same leaflets every two weeks. Fewer live adults, rising parasitised pupae and cleaner new leaves tell you natural control is working."),
 ]) + callout("note", "Use only what is registered", "Pesticide registrations change. Always check the current CIB&amp;RC registration for coconut and the product label before buying. This page cannot replace local advice.") + """

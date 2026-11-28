@@ -1,0 +1,27 @@
+URL,Title or intent,Status,Visible words,Indexation,Proposed action
+/,Entry point,Skeleton (homepage),317,noindex; not in sitemap,"Correct: tool labels, links done"
+/grow-coconut/,Grow Coconut: From Land to Bearing Palm,Skeleton (questions only),364,noindex; not in sitemap,"Research and write, or defer"
+/coconut-fertilizer/,"Coconut Fertilizer: Dose per Palm, Schedule and Calculator",Substantive draft: P0 corrections applied; calculator beta,2222,noindex; not in sitemap,Rebuild as full nutrient-balance engine; verify presets
+/yellow-leaves/,Coconut Yellow Leaves and Nutrient Deficiency,Substantive draft: technical review pending,1330,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/coconut-biostimulant/,Coconut Biostimulants: What the Evidence Supports,Substantive draft: technical review pending,1465,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/organic-coconut-farming/,Organic Coconut Farming,Substantive draft: technical review pending,1501,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/irrigation-and-soil/,"Irrigation, Soil and Water Quality for Coconut",Skeleton (questions only),199,noindex; not in sitemap,"Research and write, or defer"
+/pests-and-diseases/,Coconut Pest and Disease Clinic,Skeleton (questions only),263,noindex; not in sitemap,"Research and write, or defer"
+/bud-rot/,Coconut Bud Rot,Skeleton (questions only),123,noindex; not in sitemap,"Research and write, or defer"
+/root-wilt/,Coconut Root (Wilt) Disease,Skeleton (questions only),131,noindex; not in sitemap,"Research and write, or defer"
+/red-palm-weevil/,Red Palm Weevil in Coconut,Skeleton (questions only),132,noindex; not in sitemap,"Research and write, or defer"
+/whitefly/,Whitefly on Coconut,Substantive draft: technical review pending,2529,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/not-flowering/,Coconut Tree Not Flowering or Bearing,Substantive draft: technical review pending,1559,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/slow-growth/,Slow Growth and Stunted Coconut Palms,Substantive draft: technical review pending,1729,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/small-nuts/,Small Coconut Nuts and Poor Nut Size,Substantive draft: technical review pending,1658,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/fruit-setting/,Coconut Fruit Setting Problems and Button Shedding,Substantive draft: technical review pending,2152,noindex; not in sitemap,Verify claims against originals; add GBO block after leaflet
+/eriophyid-mite/,Coconut Eriophyid Mite,Skeleton (questions only),130,noindex; not in sitemap,"Research and write, or defer"
+/varieties-and-planting/,Coconut Varieties and Planting,Skeleton (questions only),210,noindex; not in sitemap,"Research and write, or defer"
+/coconut-varieties/,"Coconut Varieties in India: Tall, Dwarf and Hybrid",Skeleton (questions only),150,noindex; not in sitemap,"Research and write, or defer"
+/coconut-spacing-and-plants-per-acre/,How Many Coconut Palms Per Acre: Spacing Guide,Skeleton (questions only),163,noindex; not in sitemap,"Research and write, or defer"
+/harvest-and-processing/,"Coconut Harvest, Copra and Processing",Skeleton (questions only),148,noindex; not in sitemap,"Research and write, or defer"
+/intercropping-and-income/,"Coconut Intercropping, Economics and Farm Profit",Skeleton (questions only),173,noindex; not in sitemap,"Research and write, or defer"
+/farmer-tools/,Coconut Farmer Tools,Skeleton (questions only),171,noindex; not in sitemap,"Research and write, or defer"
+/market-and-schemes/,Coconut Market Information and Government Schemes,Skeleton (questions only),157,noindex; not in sitemap,"Research and write, or defer"
+/learn-and-ask/,Learn and Ask a Coconut Expert,Skeleton (questions only),115,noindex; not in sitemap,"Research and write, or defer"
+/about/,About CoconutFertilizer.in,Skeleton (questions only),109,noindex; not in sitemap,"Research and write, or defer"

@@ -32,7 +32,7 @@ SECTIONS = [
     ("Disease", "Leaf blight", "Lesions with an inverted V shape that dry from the tip, not an even colour change."),
 ]) ),
 ("test", "Confirm with a test", """
-<p>A colour guide narrows the possibilities, but a test settles the matter. ICAR-CPCRI advises testing the soil and the 14th frond roughly every three years. Take the sample the way your laboratory instructs, because wrong sampling gives wrong advice. Ask for pH, salinity and N, P, K, Mg, boron and other micronutrients. If your soil test shows more than 20 ppm available phosphorus, ICAR-CPCRI says phosphatic fertilizer can be skipped; KAU gives a lower limit of 10 ppm.</p>
+<p>A colour guide narrows the possibilities, but a test settles the matter. ICAR-CPCRI advises testing the soil and the 14th frond roughly every three years. Take the sample the way your laboratory instructs, because wrong sampling gives wrong advice. Ask for pH, salinity and N, P, K, Mg, boron and other micronutrients. Ask the laboratory how to read your phosphorus result for your soil type and test method; threshold figures quoted online have not been verified for every soil.</p>
 <p>When disease is likely, send photographs and, if asked, a sample to your KVK or the CPCRI station rather than a soil lab.</p>"""),
 ("fix", "What to do, in order", """
 """ + steps([

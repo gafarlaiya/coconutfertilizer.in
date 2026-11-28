@@ -51,16 +51,17 @@
     }
   };
 
+  // Theoretical palms per hectare come from geometry. Sources print rounded or different figures (srcHa), shown next to ours.
+  // Square: 10000/(row x plant). Triangular: 10000/(0.8660254 x s^2). Theoretical only: not the farmer's living palm count.
+  var HA_PER_ACRE = 2.47105;
   var SPACING = {
-    sq75_cpcri: { label: "7.5 x 7.5 m square (CPCRI/CDB: 177 palms/ha)", acre: 71.6 },
-    sq75_tnau: { label: "7.5 x 7.5 m square (TNAU: 175 palms/ha)", acre: 70.8 },
-    tri75: { label: "7.5 m triangular (CPCRI/KAU: 198 palms/ha)", acre: 80.1 },
-    sq9: { label: "9 x 9 m square (CPCRI: 124 palms/ha)", acre: 50.2 },
-    hedge1: { label: "Single hedge 5 x 9-10 m (KAU: 220 palms/ha)", acre: 89.0 },
-    hedge2: { label: "Double hedge 5 x 5 x 9 m (KAU: 280 palms/ha)", acre: 113.3 }
+    sq75: { label: "7.5 x 7.5 m square", ha: 10000 / (7.5 * 7.5), src: "CPCRI/CDB print 177 palms/ha; TNAU prints 175" },
+    tri75: { label: "7.5 m triangular", ha: 10000 / (0.8660254 * 7.5 * 7.5), src: "CPCRI/KAU print 198 palms/ha, which does not match geometry at 7.5 m; reviewer to confirm" },
+    sq9: { label: "9 x 9 m square", ha: 10000 / (9 * 9), src: "CPCRI prints 124 palms/ha" },
+    hedge1: { label: "Single hedge 5 x 9 m", ha: 10000 / (5 * 9), src: "KAU prints 220 palms/ha for 5 x 9 to 10 m" },
+    hedge2: { label: "Double hedge 5 x 5 x 9 m", ha: 10000 / (5 * 14 / 2), src: "KAU prints 280 palms/ha" }
   };
-
-  var P_FACTOR = { high: 0, mid: 0.5, low: 1, unknown: 1 };
+  Object.keys(SPACING).forEach(function (k) { SPACING[k].acre = SPACING[k].ha / HA_PER_ACRE; });
 
   function doseFor(presetKey, age) {
     var p = PRESETS[presetKey];
@@ -77,28 +78,31 @@
     return { npk: p.ages[use].slice(), usedAge: use, note: p.note[use] || "" };
   }
 
+  // Nutrient balance. Doses are the published g nutrient per palm per year, applied exactly. No soil-P factor and no green-manure
+  // credit is applied: neither has a verified, applicable basis (see docs/review/correction-matrix.md).
   function calculate(o) {
     var N = o.N, P = o.P, K = o.K, palms = o.palms;
-    var pf = P_FACTOR[o.soilP || "unknown"];
-    var adj = { N: N, P: P * pf, K: K };
-    if (o.greenManure) adj.N = N * 0.7;                  // CPCRI: basin green manure can substitute up to 30% of chemical N
-    var perPalm = {};
+    var perPalm = {}, warnings = [], supplied = { N: 0, P: 0, K: 0 };
     if (o.mode === "dap") {
-      var dap = adj.P / 0.46 / 1000;
-      var nFromDap = 0.18 * dap;
+      var dap = P / 0.46 / 1000;                      // kg DAP to meet the P2O5 target
+      var nFromDap = 0.18 * dap * 1000;               // g N that DAP brings
       perPalm.dap = dap;
-      perPalm.urea = Math.max(0, adj.N / 1000 - nFromDap) / 0.46;
-      perPalm.mop = adj.K / 0.60 / 1000;
+      var nLeft = N - nFromDap;
+      if (nLeft < 0) { warnings.push("DAP alone supplies more nitrogen (" + Math.round(nFromDap) + " g) than the " + N + " g target. Use single super phosphate instead."); nLeft = 0; }
+      perPalm.urea = nLeft / 0.46 / 1000;
+      perPalm.mop = K / 0.60 / 1000;
+      supplied.N = nFromDap + perPalm.urea * 460; supplied.P = dap * 460; supplied.K = perPalm.mop * 600;
     } else {
-      perPalm.urea = adj.N / 0.46 / 1000;
-      perPalm.ssp = adj.P / 0.16 / 1000;
-      perPalm.mop = adj.K / 0.60 / 1000;
+      perPalm.urea = N / 0.46 / 1000;
+      perPalm.ssp = P / 0.16 / 1000;
+      perPalm.mop = K / 0.60 / 1000;
+      supplied.N = N; supplied.P = P; supplied.K = K;
     }
     var perAcre = {};
     Object.keys(perPalm).forEach(function (k) { perAcre[k] = perPalm[k] * palms; });
-    return { adjusted: adj, perPalm: perPalm, perAcre: perAcre, palms: palms, pFactor: pf };
+    return { target: { N: N, P: P, K: K }, supplied: supplied, warnings: warnings, perPalm: perPalm, perAcre: perAcre, palms: palms };
   }
 
-  var api = { PRESETS: PRESETS, SPACING: SPACING, P_FACTOR: P_FACTOR, doseFor: doseFor, calculate: calculate };
+  var api = { PRESETS: PRESETS, SPACING: SPACING, doseFor: doseFor, calculate: calculate };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.CocoCalc = api;
 })(typeof self !== "undefined" ? self : this);
