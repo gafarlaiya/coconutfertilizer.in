@@ -87,7 +87,7 @@ _L = [
     P("/not-flowering/", "Not flowering", "Coconut Tree Not Flowering or Bearing", "Reasons a mature palm does not flower.", ["Why no flowers?"], parent="/grow-coconut/", keywords=["coconut tree not flowering"]),
     P("/slow-growth/", "Slow growth", "Slow Growth and Stunted Coconut Palms", "Why a palm grows slowly.", ["Why slow growth?"], parent="/grow-coconut/", keywords=["coconut slow growth"]),
     P("/small-nuts/", "Small nuts", "Small Coconut Nuts and Poor Nut Size", "Why nuts stay small and how to improve size.", ["Why are nuts small?"], parent="/grow-coconut/", keywords=["small coconut nuts"]),
-    P("/button-shedding/", "Button shedding", "Coconut Button Shedding and Nut Fall", "Why young nuts drop and how to tell the causes apart.", ["Why do buttons fall?"], parent="/grow-coconut/", keywords=["coconut button shedding"]),
+    P("/button-shedding/", "Fruit setting and button shedding", "Coconut Fruit Setting Problems and Button Shedding", "Why flowers and young nuts drop and how to tell the causes apart.", ["Why do buttons fall?"], parent="/grow-coconut/", keywords=["coconut button shedding"]),
     P("/eriophyid-mite/", "Eriophyid mite", "Coconut Eriophyid Mite", "Symptoms on nuts, spread and official management of the coconut eriophyid mite.",
       ["How do I recognise mite damage on nuts?", "How does it spread?", "What do official sources recommend?", "How do I avoid confusing it with nutrient problems?"],
       parent="/pests-and-diseases/", keywords=["coconut eriophyid mite"]),
