@@ -29,8 +29,8 @@ ICON = {
 from pages import PAGES, HOME_PROBLEMS, HOME_TOOLS, JOURNEY, BENTO, NAV, BOTTOM
 import page_calc
 import article
-import content_whitefly
-ARTICLES = [content_whitefly]
+import content_whitefly, content_buttons, content_smallnuts, content_noflower
+ARTICLES = [content_whitefly, content_buttons, content_smallnuts, content_noflower]
 
 BUILT_PAGES = {page_calc.PATH} | {a.PATH for a in ARTICLES}   # paths with a real content builder; everything else in PAGES is a draft placeholder
 
