@@ -1,6 +1,6 @@
 from article import table, callout, steps, checks, cards
 
-PATH = "/coconut-button-shedding-and-nut-fall/"
+PATH = "/button-shedding/"
 KICKER = "Problem guide"
 H1 = "Coconut Button Shedding and Nut Fall: Causes, Diagnosis and What to Do"
 TITLE = "Coconut Button Shedding and Nut Fall: Causes and Fixes | CoconutFertilizer.in"
@@ -31,16 +31,16 @@ SECTIONS = [
 """ + table(["What you find", "What it points to", "What to check next"], [
     ["Tiny buttons, clean, dry and shrivelled, no damage", "Normal shedding, pollination failure or moisture stress", "Check irrigation history and recent weather during flowering."],
     ["Larger buttons or small nuts, clean drop, no rot", "Potassium or boron shortage, or water stress", "Check leaf colour pattern, last fertilizer date, soil and leaf tests."],
-    ["Brown patches or fissures starting under the perianth", "Eriophyid mite", "See <a href=\"/pests-and-diseases/coconut-eriophyid-mite/\">eriophyid mite</a> and inspect the bunch."],
+    ["Brown patches or fissures starting under the perianth", "Eriophyid mite", "See <a href=\"/eriophyid-mite/\">eriophyid mite</a> and inspect the bunch."],
     ["Rotting at the base, wet, foul smell, rubbery stalk", "Mahali (Phytophthora) or fungal rot", "Check drainage, rain, spacing and the crown. Ask an expert."],
     ["Gnaw marks or tooth marks on nuts", "Rats", "Look for gnawed husks on the ground and in the crown."],
     ["Pinkish wax colonies on buttons", "Mealybugs", "Inspect the spindle and spathes; ants usually accompany them."],
 ]) + callout("tip", "Write it down", "Note the date, rainfall, last irrigation and last fertilizer next to what you found. A small diary turns a mystery into a pattern within two seasons.")),
 ("nutrition", "Nutrition fixes: potash, boron and balanced NPK", """
-<p>Start with the fertilizer baseline. An adult tall palm needs about 500 g nitrogen, 320 g P<sub>2</sub>O<sub>5</sub> and 1,200 g K<sub>2</sub>O per year in two or more splits (ICAR-CPCRI and CDB, 2020). Potash is the nutrient most closely tied to nut retention and size, so cutting potash to save money is a false economy. Use the <a href="/coconut-fertilizer-schedule-and-calculator/">fertilizer calculator</a> to turn these figures into kilograms of urea, super phosphate and muriate of potash.</p>
+<p>Start with the fertilizer baseline. An adult tall palm needs about 500 g nitrogen, 320 g P<sub>2</sub>O<sub>5</sub> and 1,200 g K<sub>2</sub>O per year in two or more splits (ICAR-CPCRI and CDB, 2020). Potash is the nutrient most closely tied to nut retention and size, so cutting potash to save money is a false economy. Use the <a href="/coconut-fertilizer/">fertilizer calculator</a> to turn these figures into kilograms of urea, super phosphate and muriate of potash.</p>
 <p><b>Boron.</b> CPCRI's technical bulletin on boron links deficiency with malformed leaves, aborted flower spikes and button shedding. The doses in institutional guides are not identical. TNAU's special-problems page and research summary give about 200 to 250 g borax per palm per year for button shedding. Other institutional figures for severe boron deficiency range from 50 g to 500 g, in different splits. Because the range is wide and borax is toxic when overdone, we do not give a single number here. Check your leaf test or ask your KVK, then apply in the basin and water in.</p>
 <p><b>Pencil-point mixture.</b> For severe micronutrient disorders, TNAU describes dissolving 225 g each of borax, zinc sulphate, manganese sulphate, ferrous sulphate and copper sulphate, plus 10 g of ammonium molybdate, in 10 litres of water and pouring it in a basin of 1.8 m radius, along with the normal fertilizer dose.</p>""" + callout("warn", "More is not better", "Boron has a narrow safe range. Overdosing burns roots and leaves. Never exceed the dose your local institution gives, and do not combine it with random shop mixes.") + """
-<p>For barren or small nuts, TNAU also suggests an extra 2 kg of muriate of potash and 200 g of borax per palm per year for three years. See <a href="/coconut-small-nuts-and-poor-nut-size/">small nuts</a>.</p>"""),
+<p>For barren or small nuts, TNAU also suggests an extra 2 kg of muriate of potash and 200 g of borax per palm per year for three years. See <a href="/small-nuts/">small nuts</a>.</p>"""),
 ("water", "Water and soil fixes that stop the drop", """
 <p>Irrigation is the cheapest button-shedding treatment when summer water is short. Keep soil moisture steady through the dry months and avoid long gaps followed by flooding. Where drip is used, the CPCRI summary gives 27 to 32 litres per palm per day for adults, rising in hot months; follow your local recommendation.</p>
 <p>Husk burial conserves monsoon moisture. The research summary describes burying 100 to 300 husks per palm in trenches, concave side up, or applying coir pith compost. Both hold water in the root zone into summer.</p>
@@ -72,13 +72,13 @@ FAQ = [
     ("Can too much nitrogen cause nut drop?", "The research summary lists excess nitrogen with K, B and Zn shortage as a nutrient cause. Keep fertilizer balanced, with enough potash."),
     ("Is button shedding caused by lack of pollination?", "It can be. Female flowers are receptive around 19 to 20 days after the spathe opens. Weak insect activity, wind or rain at that time can leave flowers unfertilised."),
     ("What is the best fertilizer to stop button shedding?", "There is no single product. Apply the balanced NPK dose with full potash, correct pH, irrigate regularly and add boron as recommended locally."),
-    ("Does whitefly cause button shedding?", "Not directly, but a heavy whitefly attack weakens the palm. See <a href=\"/pests-and-diseases/rugose-spiralling-whitefly/\">whitefly on coconut</a>."),
+    ("Does whitefly cause button shedding?", "Not directly, but a heavy whitefly attack weakens the palm. See <a href=\"/whitefly/\">whitefly on coconut</a>."),
 ]
 PAS = ["coconut button shedding remedy", "coconut nut fall causes", "coconut tender nuts falling", "borax for coconut tree", "coconut flowers falling", "why coconuts fall before maturity",
        "coconut tree buttons drying", "potash for coconut", "Mahali disease coconut", "coconut fruit setting problems"]
-RELATED = [("/coconut-small-nuts-and-poor-nut-size/", "Small nuts and poor nut size", "Why nuts stay small and how to improve size."),
-           ("/coconut-fertilizer-schedule-and-calculator/", "Fertilizer schedule and calculator", "Doses per palm and per acre from institutional sources."),
-           ("/pests-and-diseases/rugose-spiralling-whitefly/", "Whitefly on coconut", "Identify it and manage sooty mould.")]
+RELATED = [("/small-nuts/", "Small nuts and poor nut size", "Why nuts stay small and how to improve size."),
+           ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses per palm and per acre from institutional sources."),
+           ("/whitefly/", "Whitefly on coconut", "Identify it and manage sooty mould.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut.",
            "ICAR-CPCRI Technical Bulletin 40. Boron deficiency in coconut: diagnosis and correction (cpcri.gov.in).",
            "TNAU Agritech Portal. Coconut nutrient management and special problems (agritech.tnau.ac.in).",

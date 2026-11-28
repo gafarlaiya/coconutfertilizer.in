@@ -1,6 +1,6 @@
 from article import table, callout, steps, checks, cards
 
-PATH = "/coconut-tree-not-flowering-or-bearing/"
+PATH = "/not-flowering/"
 KICKER = "Problem guide"
 H1 = "Coconut Tree Not Flowering or Not Bearing: Reasons and What to Do"
 TITLE = "Coconut Tree Not Flowering or Bearing: Causes and Fixes | CoconutFertilizer.in"
@@ -44,7 +44,7 @@ SECTIONS = [
     "Do not plant too deep; keep the bole above ground level.",
     "Follow the recommended spacing so crowns get light.",
     "Irrigate young palms through the first dry seasons.",
-    "Apply the age-wise fertilizer doses from the <a href=\"/coconut-fertilizer-schedule-and-calculator/\">schedule and calculator</a>.",
+    "Apply the age-wise fertilizer doses from the <a href=\"/coconut-fertilizer/\">schedule and calculator</a>.",
     "Choose intercrops that do not shade the young palms.",
 ]) ),
 ]
@@ -70,9 +70,9 @@ FAQ = [
 ]
 PAS = ["coconut tree not flowering reason", "coconut tree not giving fruit", "coconut tree flowering age", "dwarf coconut flowering time", "coconut tree only leaves no nuts", "how to make coconut tree flower",
        "coconut palm not bearing after 8 years", "shade coconut yield", "coconut tree phosphorus", "coconut white grub"]
-RELATED = [("/coconut-slow-growth-and-stunted-palms/", "Slow growth and stunted palms", "Why a palm grows slowly and what helps."),
-           ("/coconut-button-shedding-and-nut-fall/", "Button shedding and nut fall", "When flowers form but nuts drop."),
-           ("/coconut-fertilizer-schedule-and-calculator/", "Fertilizer schedule and calculator", "Doses by palm age.")]
+RELATED = [("/slow-growth/", "Slow growth and stunted palms", "Why a palm grows slowly and what helps."),
+           ("/button-shedding/", "Button shedding and nut fall", "When flowers form but nuts drop."),
+           ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses by palm age.")]
 SOURCES = ["Niral, V., Rajesh, M. K. and Parthasarathy, V. A. Coconut (flowering ages of dwarfs, talls and hybrids). ICAR-CPCRI.",
            "Review of coconut flowering and pollination biology (core.ac.uk/download/236019909).",
            "Sri Lanka Coconut Research Institute study of bearing and non-bearing palms (core.ac.uk/download/52172896).",

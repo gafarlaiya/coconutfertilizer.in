@@ -1,6 +1,6 @@
 from article import table, callout, steps, checks, cards
 
-PATH = "/coconut-small-nuts-and-poor-nut-size/"
+PATH = "/small-nuts/"
 KICKER = "Problem guide"
 H1 = "Small Coconut Nuts and Poor Nut Size: Why It Happens and How to Improve It"
 TITLE = "Small Coconut Nuts: Causes of Poor Nut Size and Fixes | CoconutFertilizer.in"
@@ -28,7 +28,7 @@ SECTIONS = [
 <p>Guessing with boron or potash costs money and can harm palms. Three checks narrow the cause quickly.</p>
 """ + steps([
     ("Look at the nut", "Cut open nuts of the right age. Fissures and brown patches mean mite. A dry, thin kernel with no damage points to nutrition or water."),
-    ("Look at the palm", "Orange or brown leaf margins with a green midrib triangle point to potassium. Distorted, crinkled new leaves point to boron. See <a href=\"/coconut-nutrient-deficiency-and-yellowing/\">yellowing and deficiencies</a>."),
+    ("Look at the palm", "Orange or brown leaf margins with a green midrib triangle point to potassium. Distorted, crinkled new leaves point to boron. See <a href=\"/yellow-leaves/\">yellowing and deficiencies</a>."),
     ("Test soil and leaf", "ICAR-CPCRI advises testing soil and the 14th frond roughly every three years. Boron below 0.3 ppm in soil or 10 ppm in leaf supports a boron diagnosis."),
     ("Check water and spacing", "Count irrigation gaps in the dry months and measure spacing. Crowded palms compete for water and light.")
 ]) + """<p>Take leaf samples from the 14th frond as your KVK or soil-testing laboratory instructs. A laboratory can say whether boron, potassium, magnesium or zinc is out of range, so you treat only what is wrong.</p>"""),
@@ -67,9 +67,9 @@ FAQ = [
 ]
 PAS = ["coconut nuts small size reason", "barren coconut nuts remedy", "increase coconut size", "coconut fruit not filling", "potash and borax for coconut", "coconut nut size fertilizer",
        "empty coconut shell no water", "coconut tree poor yield", "coconut water less in nuts", "14th frond leaf test coconut"]
-RELATED = [("/coconut-button-shedding-and-nut-fall/", "Button shedding and nut fall", "Why young nuts drop."),
-           ("/coconut-fertilizer-schedule-and-calculator/", "Fertilizer schedule and calculator", "Doses per palm and per acre."),
-           ("/pests-and-diseases/coconut-eriophyid-mite/", "Eriophyid mite", "Nut damage you may mistake for nutrition.")]
+RELATED = [("/button-shedding/", "Button shedding and nut fall", "Why young nuts drop."),
+           ("/coconut-fertilizer/", "Fertilizer schedule and calculator", "Doses per palm and per acre."),
+           ("/eriophyid-mite/", "Eriophyid mite", "Nut damage you may mistake for nutrition.")]
 SOURCES = ["ICAR-CPCRI and Coconut Development Board (2020). Cultivation Practices for Coconut.",
            "ICAR-CPCRI Technical Bulletin 40. Boron deficiency in coconut: diagnosis and correction.",
            "TNAU Agritech Portal. Coconut nutrient management and special problems.",

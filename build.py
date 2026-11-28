@@ -72,7 +72,7 @@ def shell(path, title, desc, body, crumbs=None, live=False, schemas=None, script
 <main id="main">{crumbh and '<div class="container">' + crumbh + '</div>'}{body}</main>
 <footer class="foot"><div class="container"><div class="grid">
 <div><b>CoconutFertilizer.in</b>A free coconut farming guide for Indian farmers, by <a href="https://www.gujaratbio.com/">Gujarat Bio Organics Pvt. Ltd.</a>, Bhavnagar, Gujarat. Working with farmers since 2006.</div>
-<div><b>Grow</b><a href="/grow-coconut/">Grow coconut</a><br><a href="/varieties-and-planting/">Varieties and planting</a><br><a href="/nutrition-and-fertilizer/">Nutrition and fertilizer</a><br><a href="/irrigation-and-soil/">Irrigation and soil</a></div>
+<div><b>Grow</b><a href="/grow-coconut/">Grow coconut</a><br><a href="/varieties-and-planting/">Varieties and planting</a><br><a href="/coconut-fertilizer/">Coconut fertilizer</a><br><a href="/irrigation-and-soil/">Irrigation and soil</a></div>
 <div><b>Protect and earn</b><a href="/pests-and-diseases/">Pests and diseases</a><br><a href="/harvest-and-processing/">Harvest and processing</a><br><a href="/intercropping-and-income/">Intercropping and income</a><br><a href="/market-and-schemes/">Market and schemes</a></div>
 <div><b>Help</b><a href="{wa('Hello, I grow coconut. I have a question:')}" rel="nofollow">WhatsApp {PHONE}</a><br><a href="/farmer-tools/">Farmer tools</a><br><a href="/learn-and-ask/">Learn and ask an expert</a><br><a href="/about/">About this site</a><br><a href="https://www.gujaratbio.com/crops/coconut">GBO coconut page</a></div>
 </div><p>General guidance from published research and official recommendations. Always follow the product label and your local KVK or state agriculture department. Results vary with soil, water, weather and care. No yield or income is guaranteed.</p></div></footer>
@@ -160,6 +160,13 @@ if __name__ == "__main__":
         ap = PAGES[a.PATH]
         write(a.PATH, shell(a.PATH, a.TITLE, a.DESC, article.render(vars(a), media), [("/", "Home"), (ap["parent"], PAGES[ap["parent"]]["nav"])],
                             live=False, schemas=article.schemas(SITE, vars(a))))
+    RED = [("/pests-and-diseases/rugose-spiralling-whitefly/", "/whitefly/"), ("/pests-and-diseases/coconut-bud-rot/", "/bud-rot/"), ("/pests-and-diseases/coconut-root-wilt/", "/root-wilt/"),
+           ("/pests-and-diseases/red-palm-weevil/", "/red-palm-weevil/"), ("/pests-and-diseases/coconut-eriophyid-mite/", "/eriophyid-mite/"),
+           ("/coconut-fertilizer-schedule-and-calculator/", "/coconut-fertilizer/"), ("/nutrition-and-fertilizer/", "/coconut-fertilizer/"),
+           ("/coconut-button-shedding-and-nut-fall/", "/button-shedding/"), ("/coconut-small-nuts-and-poor-nut-size/", "/small-nuts/"),
+           ("/coconut-tree-not-flowering-or-bearing/", "/not-flowering/"), ("/coconut-slow-growth-and-stunted-palms/", "/slow-growth/"),
+           ("/coconut-nutrient-deficiency-and-yellowing/", "/yellow-leaves/"), ("/organic-coconut-and-biostimulants/", "/coconut-biostimulant/")]
+    open(os.path.join(DIST, "_redirects"), "w").write("".join(f"{a} {b} 301\n" for a, b in RED))
     for f in ("calc.js", "calc-ui.js"):
         shutil.copy(os.path.join(ROOT, "src", f), DIST)
     write("/404.html", shell("/404.html", "Page not found | CoconutFertilizer.in", "This page does not exist.",

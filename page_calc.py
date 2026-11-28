@@ -1,10 +1,10 @@
-"""Content for /coconut-fertilizer-schedule-and-calculator/. Every figure comes from research-reference.md (section numbers in comments).
+"""Content for /coconut-fertilizer/. Every figure comes from research-reference.md (section numbers in comments).
 Nothing here is original agronomy: it restates cited institutional recommendations. Page stays draft until a named reviewer signs it off."""
 import html
 
 esc = html.escape
-PATH = "/coconut-fertilizer-schedule-and-calculator/"
-TITLE = "Coconut Fertilizer Schedule and Per-Palm Calculator | CoconutFertilizer.in"
+PATH = "/coconut-fertilizer/"
+TITLE = "Coconut Fertilizer: Dose per Palm, Schedule and Calculator | CoconutFertilizer.in"
 DESC = "Coconut fertilizer doses per palm and per acre from ICAR-CPCRI, CDB, TNAU, KAU and BSKKV, with a calculator from nutrient dose to urea, SSP and potash."
 
 
@@ -156,7 +156,7 @@ def body():
 </ul>
 <p class="small"><b>Author:</b> Gujarat Bio Organics editorial team. <b>Technical reviewer:</b> Gafar Laiya, Founder and CEO, Gujarat Bio Organics (sign-off pending). <b>Last reviewed:</b> not yet reviewed. Links to each source document are being added.</p>
 <h2>Related</h2>
-<div class="related"><a href="/nutrition-and-fertilizer/">Nutrition and fertilizer</a><a href="/coconut-nutrient-deficiency-and-yellowing/">Yellowing and deficiencies</a><a href="/organic-coconut-and-biostimulants/">Organic and biostimulants</a><a href="/coconut-spacing-and-plants-per-acre/">Palms per acre</a></div>
+<div class="related"><a href="/coconut-fertilizer/">Nutrition and fertilizer</a><a href="/yellow-leaves/">Yellowing and deficiencies</a><a href="/coconut-biostimulant/">Organic and biostimulants</a><a href="/coconut-spacing-and-plants-per-acre/">Palms per acre</a></div>
 </div>"""
 
 
