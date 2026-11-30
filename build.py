@@ -29,8 +29,8 @@ ICON = {
 from pages import PAGES, HOME_PROBLEMS, HOME_TOOLS, JOURNEY, BENTO, NAV, BOTTOM
 import page_calc
 import article
-import content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic, content_fruitset
-ARTICLES = [content_fruitset, content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic]
+import content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic, content_fruitset, content_budrot, content_rootwilt, content_rpw, content_mite, content_varieties, content_spacing
+ARTICLES = [content_fruitset, content_whitefly, content_buttons, content_smallnuts, content_noflower, content_slowgrowth, content_yellow, content_biostim, content_organic, content_budrot, content_rootwilt, content_rpw, content_mite, content_varieties, content_spacing]
 
 BUILT_PAGES = {page_calc.PATH} | {a.PATH for a in ARTICLES}   # paths with a real content builder; everything else in PAGES is a draft placeholder
 
