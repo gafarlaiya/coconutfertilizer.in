@@ -101,7 +101,7 @@ def body():
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in FAQ)
     return f"""<div class="container reading section">
 <h1>Coconut Fertilizer: Dose per Palm, Schedule and Calculator</h1>
-<div class="draft"><b>Draft for review.</b> Every number on this page comes from the cited institution. A named technical reviewer has not yet signed it off, so it is hidden from search engines. Pesticide advice is not on this page.</div>
+<div class="draft"><b>Reviewer status.</b> Every number on this page comes from the cited institution. Independent technical review by a named reviewer is still in progress, so treat doses as published guidance and confirm with your local KVK. Pesticide advice is not on this page.</div>
 <div class="answer"><b>Direct answer.</b> ICAR-CPCRI, the Coconut Development Board, KAU and UAS Bengaluru recommend 500 g nitrogen, 320 g P₂O₅ and 1,200 g K₂O per adult tall palm per year. TNAU gives 560 : 320 : 1,200 g. Irrigated hybrids are given 1,000 : 500 : 2,000 g (KAU, TNAU). Coconut is a heavy potassium feeder, so potash is the largest part of the dose. Use the calculator below to turn a dose into kilograms of urea, SSP, DAP and potash.</div>
 <h2 id="calculator">Calculator: from dose to fertilizer bags</h2>
 <p>Pick the institution whose advice fits your state, the palm age and your spacing. The calculator uses that institution's published dose for that age. It does not invent doses.</p>

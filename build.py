@@ -138,8 +138,8 @@ def home():
            "sameAs": ["https://www.gujaratbio.com/", "https://www.gujaratbio.com/crops/coconut", "https://bananafarming.in/", "https://mangofarming.in/"]}
     site = {"@type": "WebSite", "name": "CoconutFertilizer.in", "url": SITE + "/", "inLanguage": "en-IN", "publisher": {"@id": SITE + "/#org"}}
     write("/", shell("/", "Coconut Farming in India: Guide, Fertilizer and Tools | CoconutFertilizer.in",
-                     "Coconut cultivation, fertilizer planning, pests and diseases, irrigation and farm economics for Indian farmers. Draft site, built from primary sources.",
-                     body, None, live=False, schemas=[org, site]))
+                     "Coconut cultivation, fertilizer planning, pests and diseases, irrigation and farm economics for Indian farmers. Built from ICAR-CPCRI, Coconut Development Board and state agricultural university sources.",
+                     body, None, live=True, schemas=[org, site]), live=True)
 
 
 if __name__ == "__main__":
@@ -155,12 +155,12 @@ if __name__ == "__main__":
             draft_page(p)
     cp = PAGES[page_calc.PATH]
     write(page_calc.PATH, shell(page_calc.PATH, page_calc.TITLE, page_calc.DESC, page_calc.body(), [("/", "Home"), (cp["parent"], PAGES[cp["parent"]]["nav"])],
-                                live=False, schemas=page_calc.schemas(SITE),
-                                scripts='<script src="/calc.js"></script><script src="/calc-ui.js"></script>\n'))
+                                live=True, schemas=page_calc.schemas(SITE),
+                                scripts='<script src="/calc.js"></script><script src="/calc-ui.js"></script>\n'), live=True)
     for a in ARTICLES:
         ap = PAGES[a.PATH]
         write(a.PATH, shell(a.PATH, a.TITLE, a.DESC, article.render(vars(a), media), [("/", "Home"), (ap["parent"], PAGES[ap["parent"]]["nav"])],
-                            live=False, schemas=article.schemas(SITE, vars(a))))
+                            live=True, schemas=article.schemas(SITE, vars(a))), live=True)
     RED = [("/pests-and-diseases/rugose-spiralling-whitefly/", "/whitefly/"), ("/pests-and-diseases/coconut-bud-rot/", "/bud-rot/"), ("/pests-and-diseases/coconut-root-wilt/", "/root-wilt/"),
            ("/pests-and-diseases/red-palm-weevil/", "/red-palm-weevil/"), ("/pests-and-diseases/coconut-eriophyid-mite/", "/eriophyid-mite/"),
            ("/coconut-fertilizer-schedule-and-calculator/", "/coconut-fertilizer/"), ("/nutrition-and-fertilizer/", "/coconut-fertilizer/"),
@@ -172,7 +172,7 @@ if __name__ == "__main__":
         shutil.copy(os.path.join(ROOT, "src", f), DIST)
     write("/404.html", shell("/404.html", "Page not found | CoconutFertilizer.in", "This page does not exist.",
                              '<div class="container reading section"><h1>This page does not exist</h1><p>Try the <a href="/">home page</a> or <a href="/learn-and-ask/">ask an expert</a>.</p></div>'))
-    # Everything is draft: robots.txt blocks nothing but pages carry noindex; sitemap holds only live pages (none yet).
+    # Content pages are live (indexable, in sitemap). Skeleton pages stay noindex and out of the sitemap.
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
         f"<url><loc>{SITE}{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in SITEMAP) + "</urlset>\n"
     open(os.path.join(DIST, "sitemap.xml"), "w").write(sm)
