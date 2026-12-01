@@ -10,6 +10,7 @@ from urllib.parse import quote
 SITE = "https://coconutfertilizer.in"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
+GTM_ID = "GTM-PDZCCQXJ"
 WA = "919978791167"
 PHONE = "+91 99787 91167"
 TODAY = "2026-11-28"
@@ -65,7 +66,7 @@ def shell(path, title, desc, body, crumbs=None, live=False, schemas=None, script
 <meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="CoconutFertilizer.in"><meta property="og:locale" content="en_IN">
 <meta name="theme-color" content="#174B36"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{fonts}"><link rel="stylesheet" href="/styles.css?v={TODAY}">{ld}
+<script src="/gtm-init.js" async></script><link rel="stylesheet" href="{fonts}"><link rel="stylesheet" href="/styles.css?v={TODAY}">{ld}
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="container"><a class="brand" href="/">{LEAF}CoconutFertilizer.in</a><nav class="nav" aria-label="Main">{nav}</nav></div></header>
@@ -149,6 +150,7 @@ if __name__ == "__main__":
     shutil.copy(os.path.join(ROOT, "src", "styles.css"), DIST)
     open(os.path.join(DIST, "icon.svg"), "w").write(LEAF.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"').replace("<svg ", '<svg width="64" height="64" ', 1)
                                                       .replace("<path", '<rect width="32" height="32" rx="7" fill="#F8F7F1"/><path', 1))
+    open(os.path.join(DIST, "gtm-init.js"), "w").write("window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=%s';document.head.appendChild(s);\n" % GTM_ID)
     home()
     for p in PAGES.values():
         if p["path"] not in BUILT_PAGES:
@@ -177,8 +179,8 @@ if __name__ == "__main__":
         f"<url><loc>{SITE}{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in SITEMAP) + "</urlset>\n"
     open(os.path.join(DIST, "sitemap.xml"), "w").write(sm)
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
-    csp = "; ".join(["default-src 'self'", "script-src 'self'", "style-src 'self' https://fonts.googleapis.com", "font-src https://fonts.gstatic.com",
-                     "img-src 'self' data:", "connect-src 'self'", "object-src 'none'", "base-uri 'self'", "form-action 'self'", "frame-ancestors 'none'"])
+    csp = "; ".join(["default-src 'self'", "script-src 'self' https://www.googletagmanager.com", "style-src 'self' https://fonts.googleapis.com", "font-src https://fonts.gstatic.com",
+                     "img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com", "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com", "object-src 'none'", "base-uri 'self'", "form-action 'self'", "frame-ancestors 'none'"])
     hdr = ["/*", "  X-Content-Type-Options: nosniff", "  Referrer-Policy: strict-origin-when-cross-origin",
            "  Strict-Transport-Security: max-age=31536000; includeSubDomains", "  X-Frame-Options: DENY",
            "  Permissions-Policy: camera=(), microphone=(), geolocation=()", "  Content-Security-Policy: " + csp,
