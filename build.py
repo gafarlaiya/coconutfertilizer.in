@@ -67,7 +67,7 @@ def shell(path, title, desc, body, crumbs=None, live=False, schemas=None, script
 <meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:site_name" content="CoconutFertilizer.in"><meta property="og:locale" content="en_IN">
 <meta name="theme-color" content="#174B36"><link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script src="/gtm-init.js" async></script><script src="/ga-init.js" async></script><link rel="stylesheet" href="{fonts}"><link rel="stylesheet" href="/styles.css?v={TODAY}">{ld}
+<script src="/gtm-init.js" async></script><script>window.GBO_CFG={{pageType:"",pixel:"",consentKey:"gbo_consent"}};</script><script src="/gbo-track.js?v={TODAY}" defer></script><link rel="stylesheet" href="{fonts}"><link rel="stylesheet" href="/styles.css?v={TODAY}">{ld}
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="container"><a class="brand" href="/">{LEAF}CoconutFertilizer.in</a><nav class="nav" aria-label="Main">{nav}</nav></div></header>
@@ -152,7 +152,7 @@ if __name__ == "__main__":
     open(os.path.join(DIST, "icon.svg"), "w").write(LEAF.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"').replace("<svg ", '<svg width="64" height="64" ', 1)
                                                       .replace("<path", '<rect width="32" height="32" rx="7" fill="#F8F7F1"/><path', 1))
     open(os.path.join(DIST, "gtm-init.js"), "w").write("window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=%s';document.head.appendChild(s);\n" % GTM_ID)
-    open(os.path.join(DIST, "ga-init.js"), "w").write("window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','%s');window.addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=%s';document.head.appendChild(s)},800)});\n" % (GA_ID, GA_ID))
+    shutil.copy(os.path.join(ROOT, "src", "gbo-track.js"), os.path.join(DIST, "gbo-track.js"))
     home()
     for p in PAGES.values():
         if p["path"] not in BUILT_PAGES:
